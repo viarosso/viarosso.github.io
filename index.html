@@ -8,9 +8,9 @@
 <meta property="og:title" content="비아로쏘 VIAROSSO">
 <meta property="og:description" content="양재 서울오토갤러리 슈퍼카·수입중고차 매매 | 문의 010-8466-8777">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0d0d0f;--ink:#f4f4f5;--mute:#a1a1aa;--red:#d7141a;--card:#18181b;--line:#27272a}
+:root{color-scheme:dark;--bg:#0d0d0f;--ink:#f4f4f5;--mute:#a1a1aa;--red:#c3112f;--card:#18181b;--line:#27272a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration:none}
@@ -18,8 +18,8 @@ a{color:inherit;text-decoration:none}
 radial-gradient(120% 80% at 80% 10%,#3a0507 0%,transparent 60%),linear-gradient(180deg,#140405,#0d0d0f);overflow:hidden}
 .hero svg{position:absolute;inset:auto -10% 0 -10%;width:120%;height:70%;opacity:.9}
 .wrap{max-width:520px;margin:0 auto;width:100%;position:relative}
-.logo{font:700 clamp(40px,11vw,56px)/1 Oswald,sans-serif;letter-spacing:.04em;margin:0}
-.logo b{color:var(--red)}
+.logo{margin:0;line-height:0}
+.logo img{width:min(100%,340px);height:auto}
 .sub{margin:10px 0 0;color:#e4e4e7;font-size:16px}
 .tag{display:inline-block;margin-top:12px;font-size:13px;color:var(--mute)}
 main{padding:20px 16px 40px}
@@ -47,18 +47,18 @@ footer{text-align:center;color:#71717a;font-size:13px;padding:0 16px 32px}
 <body>
 <header class="hero">
 <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<path d="M-20 200 C150 170 250 120 330 120 S520 150 640 90" stroke="#d7141a" stroke-width="3" fill="none" opacity=".7"/>
-<path d="M-20 215 C160 190 260 150 340 150 S520 175 640 125" stroke="#d7141a" stroke-width="1.5" fill="none" opacity=".35"/>
+<path d="M-20 200 C150 170 250 120 330 120 S520 150 640 90" stroke="#c3112f" stroke-width="3" fill="none" opacity=".7"/>
+<path d="M-20 215 C160 190 260 150 340 150 S520 175 640 125" stroke="#c3112f" stroke-width="1.5" fill="none" opacity=".35"/>
 <g fill="#1c1c20" stroke="#3f3f46" stroke-width="1.5">
 <path d="M150 180 L175 150 Q205 128 255 124 L330 122 Q370 122 400 140 L440 150 Q470 156 478 170 L480 182 Z"/>
 </g>
 <path d="M200 150 Q225 134 260 131 L318 130 Q350 131 372 146 Z" fill="#0d0d0f" opacity=".9"/>
 <circle cx="205" cy="182" r="20" fill="#0d0d0f" stroke="#52525b" stroke-width="3"/>
 <circle cx="425" cy="182" r="20" fill="#0d0d0f" stroke="#52525b" stroke-width="3"/>
-<path d="M440 160 L476 166" stroke="#d7141a" stroke-width="3"/>
+<path d="M440 160 L476 166" stroke="#c3112f" stroke-width="3"/>
 </svg>
 <div class="wrap">
-<h1 class="logo">VIA<b>ROSSO</b></h1>
+<h1 class="logo"><img src="data:image/png;base64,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" alt="VIA ROSSO 비아로쏘" width="600" height="78"></h1>
 <p class="sub">슈퍼카 · 수입중고차 매매 | 양재 서울오토갤러리</p>
 <span class="tag">매입 · 위탁 · 리스승계 · 판매</span>
 </div>
@@ -99,7 +99,7 @@ yt:'<svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12
 blog:'<svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm4 4v10h2.4v-5.6L14 17h2V7h-2.4v5.6L10 7H8z"/></svg>'
 };
 const L=[
-{h:C.stock,i:'car',t:'판매중인 차량 보기',s:'@viarosso_stock · 매장 입고 실매물',bg:'#d7141a'},
+{h:C.stock,i:'car',t:'판매중인 차량 보기',s:'@viarosso_stock · 매장 입고 실매물',bg:'#c3112f'},
 {h:C.insta,i:'cam',t:'인스타그램',s:'@viarosso_official · 슈퍼카 영상',bg:'linear-gradient(45deg,#f09433,#dc2743,#bc1888)'},
 {h:C.youtube,i:'yt',t:'유튜브',s:'@비아로쏘 · 차량 영상',bg:'#ff0000'},
 {h:C.blog,i:'blog',t:'네이버 블로그',s:'차량 소개·후기·소식',bg:'#03c75a'}
